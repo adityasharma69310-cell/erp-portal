@@ -1,6 +1,4 @@
-/* =========================================
-   1. VARIABLES & GLOBAL RESET
-   ========================================= */
+
 :root {
     --bg-body: #f1f5f9;
     --bg-white: #ffffff;
@@ -32,15 +30,13 @@ body {
     line-height: 1.5;
 }
 
-/* =========================================
-   2. DASHBOARD LAYOUT (SIDEBAR + MAIN)
-   ========================================= */
+
 .dashboard-wrapper {
     display: flex;
     min-height: 100vh;
 }
 
-/* Sidebar */
+
 .sidebar {
     width: 260px;
     background-color: var(--sidebar-bg);
@@ -104,7 +100,7 @@ body {
     color: #ffffff;
 }
 
-/* Student Profile Card in Sidebar */
+
 .student-badge {
     background-color: var(--sidebar-hover);
     padding: 1rem;
@@ -143,9 +139,7 @@ body {
     font-weight: 600;
 }
 
-/* =========================================
-   3. MAIN CONTENT & TOPBAR
-   ========================================= */
+
 .main-content {
     flex-grow: 1;
     padding: 2rem 2.5rem;
@@ -177,9 +171,7 @@ body {
     font-weight: 600;
 }
 
-/* =========================================
-   4. KPI SUMMARY CARDS (CSS GRID)
-   ========================================= */
+
 .kpi-grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
@@ -221,9 +213,7 @@ body {
 .text-blue { color: var(--primary); }
 .text-amber { color: var(--amber); }
 
-/* =========================================
-   5. PANELS & ATTENDANCE PROGRESS BARS
-   ========================================= */
+
 .panel {
     background: var(--bg-white);
     padding: 1.5rem;
@@ -289,9 +279,6 @@ body {
 .fill-good { background-color: var(--primary); }
 .fill-low  { background-color: var(--red); }
 
-/* =========================================
-   6. SPLIT GRID: TIMETABLE & ASSIGNMENTS
-   ========================================= */
 .split-grid {
     display: grid;
     grid-template-columns: 1.1fr 1fr;
@@ -322,7 +309,7 @@ body {
     background-color: #f8fafc;
 }
 
-/* Task / Assignment Cards */
+
 .task-list {
     display: flex;
     flex-direction: column;
@@ -370,9 +357,7 @@ body {
     margin-top: 1rem;
 }
 
-/* =========================================
-   7. RESPONSIVE DESIGN (MOBILE & TABLET)
-   ========================================= */
+
 @media (max-width: 900px) {
     .dashboard-wrapper {
         flex-direction: column;
