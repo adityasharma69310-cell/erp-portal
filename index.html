@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chalkpad ERP | Chitkara University Student Portal</title>
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link href="https://googleapis.com" rel="stylesheet">
+    <!-- External CSS Link -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="dashboard-wrapper">
+        
+        <!-- Left Navigation Sidebar -->
+        <aside class="sidebar">
+            <div class="brand">
+                <span class="brand-icon">🎓</span>
+                <div>
+                    <h2>Chalk<span>pad</span> ERP</h2>
+                    <p class="uni-sub">Chitkara University</p>
+                </div>
+            </div>
+
+            <nav class="side-nav">
+                <a href="#overview" class="nav-item active">📊 Dashboard</a>
+                <a href="#attendance" class="nav-item">📅 Attendance</a>
+                <a href="#timetable" class="nav-item">🕒 Timetable</a>
+                <a href="#assignments" class="nav-item">📝 Assignments</a>
+                <a href="#fees" class="nav-item">💳 Fee Portal</a>
+            </nav>
+
+            <!-- Personalized Student Profile Card -->
+            <div class="student-badge">
+                <div class="avatar">AS</div>
+                <div class="student-meta">
+                    <h4>Aditya Sharma</h4>
+                    <p>B.E. CSE (AI & ML) • Sem 1</p>
+                    <span class="roll-no">Roll No: 2610992187</span>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Main Dashboard Content -->
+        <main class="main-content">
+            
+            <!-- Top Header Bar -->
+            <header class="topbar">
+                <div>
+                    <h1>Welcome, Aditya Sharma</h1>
+                    <p class="subtitle">Chitkara University • B.E. CSE (AI & ML) • Batch 2026</p>
+                </div>
+                <div class="topbar-actions">
+                    <span class="status-pill">● Roll No: 2610992187</span>
+                </div>
+            </header>
+
+            <!-- KPI Summary Cards (CSS Grid) -->
+            <section id="overview" class="kpi-grid">
+                <div class="kpi-card">
+                    <span class="kpi-label">Overall Attendance</span>
+                    <h3 class="kpi-value text-green">86.4%</h3>
+                    <p class="kpi-sub">Minimum required: 75%</p>
+                </div>
+
+                <div class="kpi-card">
+                    <span class="kpi-label">Enrolled Credits</span>
+                    <h3 class="kpi-value text-blue">22.0</h3>
+                    <p class="kpi-sub">Semester 1 Core</p>
+                </div>
+
+                <div class="kpi-card">
+                    <span class="kpi-label">Pending Tasks</span>
+                    <h3 class="kpi-value text-amber">02</h3>
+                    <p class="kpi-sub">Due this week</p>
+                </div>
+
+                <div class="kpi-card">
+                    <span class="kpi-label">Semester Fee</span>
+                    <h3 class="kpi-value text-green">Paid</h3>
+                    <p class="kpi-sub">Receipt #CU-261099</p>
+                </div>
+            </section>
+
+            <!-- Subject-Wise Attendance (Pure CSS Progress Bars) -->
+            <section id="attendance" class="panel">
+                <div class="panel-header">
+                    <h2>Subject-Wise Attendance</h2>
+                    <span class="badge-info">Updated Today</span>
+                </div>
+
+                <div class="attendance-list">
+                    <div class="att-item">
+                        <div class="att-info">
+                            <strong>Internet & Web Technologies (HTML5 & CSS3)</strong>
+                            <span>28 / 30 Lectures (93.3%)</span>
+                        </div>
+                        <div class="progress-track">
+                            <div class="progress-fill fill-high" style="width: 93.3%;"></div>
+                        </div>
+                    </div>
+
+                    <div class="att-item">
+                        <div class="att-info">
+                            <strong>Programming in C</strong>
+                            <span>25 / 30 Lectures (83.3%)</span>
+                        </div>
+                        <div class="progress-track">
+                            <div class="progress-fill fill-good" style="width: 83.3%;"></div>
+                        </div>
+                    </div>
+
+                    <div class="att-item">
+                        <div class="att-info">
+                            <strong>Linear Algebra and Calculus</strong>
+                            <span>21 / 30 Lectures (70.0%)</span>
+                        </div>
+                        <div class="progress-track">
+                            <div class="progress-fill fill-low" style="width: 70%;"></div>
+                        </div>
+                    </div>
+
+                    <div class="att-item">
+                        <div class="att-info">
+                            <strong>Foundations of AI & Machine Learning</strong>
+                            <span>26 / 30 Lectures (86.6%)</span>
+                        </div>
+                        <div class="progress-track">
+                            <div class="progress-fill fill-high" style="width: 86.6%;"></div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Two-Column Layout: Today's Schedule & Assignments -->
+            <div class="split-grid">
+                
+                <!-- Today's Timetable -->
+                <section id="timetable" class="panel">
+                    <div class="panel-header">
+                        <h2>Today's Schedule</h2>
+                    </div>
+                    <table class="erp-table">
+                        <thead>
+                            <tr>
+                                <th>Time</th>
+                                <th>Subject</th>
+                                <th>Block / Lab</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>09:00 AM</td>
+                                <td><strong>IWT Web Lab</strong></td>
+                                <td>Turing Block - 304</td>
+                            </tr>
+                            <tr>
+                                <td>11:00 AM</td>
+                                <td><strong>Programming in C</strong></td>
+                                <td>Newton Block - 102</td>
+                            </tr>
+                            <tr>
+                                <td>01:30 PM</td>
+                                <td><strong>Linear Algebra & Calculus</strong></td>
+                                <td>Newton Block - 205</td>
+                            </tr>
+                            <tr>
+                                <td>03:00 PM</td>
+                                <td><strong>AI & ML Foundations</strong></td>
+                                <td>Euler Block - 110</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </section>
+
+                <!-- Assignment Tracker -->
+                <section id="assignments" class="panel">
+                    <div class="panel-header">
+                        <h2>Assignment Submissions</h2>
+                    </div>
+                    <div class="task-list">
+                        <div class="task-card">
+                            <div>
+                                <h4>HTML & CSS Web Interface</h4>
+                                <p>IWT • GitHub Pages Submission</p>
+                            </div>
+                            <span class="tag tag-progress">In Progress</span>
+                        </div>
+
+                        <div class="task-card">
+                            <div>
+                                <h4>C Loops & String Functions</h4>
+                                <p>Programming in C • Lab Eval</p>
+                            </div>
+                            <span class="tag tag-submitted">Submitted</span>
+                        </div>
+
+                        <div class="task-card">
+                            <div>
+                                <h4>Matrix & Calculus Worksheet</h4>
+                                <p>Mathematics • Due Friday</p>
+                            </div>
+                            <span class="tag tag-pending">Pending</span>
+                        </div>
+                    </div>
+                </section>
+
+            </div>
+
+            <!-- Footer with Your Details -->
+            <footer class="erp-footer">
+                <p>Chitkara University • Developed by <strong>Aditya Sharma</strong> (Roll No: 2610992187) • B.E. CSE (AI & ML)</p>
+            </footer>
+
+        </main>
+    </div>
+
+</body>
+</html>
